@@ -16,5 +16,9 @@ Bem vindo ao Netshare wiki!
 > * = Conhecimento na área de E-commerce e Marketplace (ex-estagiário), conhecimento básico em Python e C;
 > * = Hobbies: Editar vídeos.
 
+> Lucas Tonin Leite 🙏
+> * = Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie;
+> * = Interessado em Ciência Aeroespacial, conhecimento em Python e C;
+> * = Fã numero 1 de Dragon Ball, amante de gatos e pássaros.
 
 
