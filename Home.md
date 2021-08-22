@@ -1,6 +1,6 @@
 #  NETSHARE PROJECT
 
-Welcome to the Netshare wiki!
+Bem vindo ao Netshare wiki!
 
 
 ***
