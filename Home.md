@@ -11,4 +11,10 @@ Bem vindo ao Netshare wiki!
 ***
 ## Membros:
 
+> João Pedro Bianchini Ramos 🙏
+* = Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie;
+* = Conhecimento na área de E-commerce e Marketplace, conhecimento básico em Python e C;
+* = Hobbies: Editar vídeos.
+
+
 
