@@ -23,4 +23,9 @@ Bem vindo ao Netshare wiki!
 > * = Interessado em Ciência Aeroespacial, conhecimento em Python e C;
 > * = Fã numero 1 de Dragon Ball, amante de gatos e pássaros.
 
+> Victor Costa Nova Alexandre 🙏
+> * = Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie;
+> * = Interesse na área de criação de apps/jogos, conhecimento básico em Python e C;
+> * = Como hobbie, curto videogames e estudar o mercado de apostas esportivas em jogos eletrônicos.
+
 
