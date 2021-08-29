@@ -10,7 +10,7 @@ Bem vindo ao Netshare wiki!
 
 
 ***
-![](https://imgur.com/EkzGUtG)
+![netshare](https://imgur.com/EkzGUtG)
 ## Membros:
 
 
