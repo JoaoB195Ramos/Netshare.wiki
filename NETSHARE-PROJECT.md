@@ -1,4 +1,4 @@
-![net](https://i.imgur.com/EkzGUtG.png)
+
 Bem vindo ao Netshare wiki!
 
 
@@ -10,7 +10,7 @@ Bem vindo ao Netshare wiki!
 
 
 ***
-
+![net](https://i.imgur.com/EkzGUtG.png)
 ## Membros:
 
 
