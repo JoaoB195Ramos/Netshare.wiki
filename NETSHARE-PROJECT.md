@@ -13,20 +13,19 @@ Bem vindo ao Netshare wiki!
 ![net](https://i.imgur.com/EkzGUtG.png)
 ## Membros:
 
-Agentes:
 
-Colaborador:
+Colaborador.
 - Cadastre-se na plataforma, informando seus dados pessoais e informações sobre a conta da Netflix.
 - Espere a solicitação de serviço.
 - Receba o pagamento.
 
-Cliente:
+Cliente.
 - Cadastre-se na plataforma, informando seus dados pessoais.
 - solicite um serviço.
 - efetua o pagamento.
 - usufrua do serviço.
 
-Empresa:
+Empresa.
 - gerencia todas os cadastros e suas solicitações.
 - verificar a elegibilidade das contas.
 - gerenciar o banco de dados para a liberação dos serviços.
