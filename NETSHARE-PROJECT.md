@@ -11,7 +11,6 @@ Bem vindo ao Netshare wiki!
 
 ***
 ![net](https://i.imgur.com/EkzGUtG.png)
-## Membros:
 
 
 Colaborador.
@@ -31,6 +30,7 @@ Empresa.
 - gerenciar o banco de dados para a liberação dos serviços.
 - Liberação de pagamentos.
 
+## Membros:
 
 > João Pedro Bianchini Ramos 🙏
 > * = Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie;
