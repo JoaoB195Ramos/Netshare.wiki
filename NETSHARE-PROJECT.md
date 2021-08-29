@@ -14,24 +14,23 @@ Bem vindo ao Netshare wiki!
 ## Membros:
 
 Agentes:
-/-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-/
+
 Colaborador:
 - Cadastre-se na plataforma, informando seus dados pessoais e informações sobre a conta da Netflix.
 - Espere a solicitação de serviço.
 - Receba o pagamento.
-/-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-/
+
 Cliente:
 - Cadastre-se na plataforma, informando seus dados pessoais.
 - solicite um serviço.
 - efetua o pagamento.
 - usufrua do serviço.
-/-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-/
+
 Empresa:
 - gerencia todas os cadastros e suas solicitações.
 - verificar a elegibilidade das contas.
 - gerenciar o banco de dados para a liberação dos serviços.
 - Liberação de pagamentos.
-/-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-//-/-/-/-/-/-/-/-/-/-/-/
 
 
 > João Pedro Bianchini Ramos 🙏
