@@ -10,7 +10,7 @@ Bem vindo ao Netshare wiki!
 
 
 ***
-![net](https://i.imgur.com/EkzGUtG.png)
+![net](https://i.imgur.com/QbvR3fI.jpg)
 
 
 Colaborador.
