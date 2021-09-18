@@ -13,6 +13,7 @@ Bem vindo ao Netshare wiki!
 ![net](https://i.imgur.com/QbvR3fI.jpg)
 
 ## Diagrama de Classes de Uso:
+![uso](https://i.imgur.com/JWNaD5a.png)
 
 
 Cliente.
