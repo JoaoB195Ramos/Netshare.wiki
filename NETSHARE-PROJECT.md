@@ -8,7 +8,7 @@ Bem vindo ao Netshare wiki!
 
 > Descrição: Somos uma empresa com foco em unir o útil com o agradável em um único cenário, pessoas que não utilizam 100% de sua conta Netflix e outros, usufruem de um compartilhamento mútuo com pessoas que necessitam economizar, assim ambas as partes sairiam satisfeitas. Nosso sistema abrigará um amplo banco com todos os dados, correções e backups automatizados.
 
-
+## Fluxo das Atividades de Negócios:
 ***
 ![net](https://i.imgur.com/QbvR3fI.jpg)
 
@@ -45,6 +45,6 @@ Empresa.
 > Victor Costa Nova Alexandre 🙏
 > * = Cursando Ciência Da Computação na Faculdade Presbiteriana Mackenzie; 
 > * = Interesse na área de criação de apps/jogos, conhecimento básico em Python e C;
-> * = Como hobbies, curto jogar videogames, ver séries. 🎮
+> * = Como hobbie, curto jogar videogames. 🎮
 
 
