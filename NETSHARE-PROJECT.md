@@ -40,11 +40,20 @@ Netshare.
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
+- Descrição: Gerenciamento de pedidos e liberação de contas
+- Ator: Funcionário
+- Pré-condição = solicitação de serviço.
+- Pós-condição = liberação de conta para o cliente e liberação de pagamento para o colaborador.
 
 ![Finaliza pedido](https://i.imgur.com/OlraK6G.png)
 
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
+- Descrição: Ceder conta e dados para o sistema empresa afim de receber em troca um contrato financeiro entre cliente e colaborador.
+- Ator: Colaborador
+- Pré-condição = ceder credenciais.
+- Pós-condição = Contrato financeiro como pré-requisito.
+
 
 ![Colaborador](https://i.imgur.com/x2xyFba.png)
 
