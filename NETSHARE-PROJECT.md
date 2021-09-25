@@ -49,4 +49,4 @@ Netshare.
 > * = Interesse na área de criação de apps/jogos, conhecimento básico em Python e C;
 > * = Como hobbie, curto jogar videogames. 🎮
 
-
+![realiza pedido](https://i.imgur.com/cefaKI3.png)
