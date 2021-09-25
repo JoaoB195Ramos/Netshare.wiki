@@ -32,6 +32,12 @@ Netshare.
 - Verificar a elegibilidade das contas em seu estoque.
 - Entregar a conta ao cliente.
 
+## Especificação de Cenário de Caso de Uso:
+- Caso de Uso - Realizar Pedido 
+- Feito por: Victor Costa 
+
+![realiza pedido](https://i.imgur.com/cefaKI3.png)
+
 ## Membros:
 
 > João Pedro Bianchini Ramos 🙏
@@ -49,4 +55,4 @@ Netshare.
 > * = Interesse na área de criação de apps/jogos, conhecimento básico em Python e C;
 > * = Como hobbie, curto jogar videogames. 🎮
 
-![realiza pedido](https://i.imgur.com/cefaKI3.png)
+
