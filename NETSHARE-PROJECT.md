@@ -35,6 +35,10 @@ Netshare.
 ## Especificação de Cenário de Caso de Uso:
 ## Caso de Uso - Realizar Pedido 
 - Feito por: Victor Costa 
+- Descrição: Permitir o cliente realizar um pedido no sistema
+- Ator: Cliente
+- Pré-Condição: Cliente solicita o cadastro no sistema
+- Pós-Condição: Informação e pagamento do pedido registrado no sistema
 
 ![realiza pedido](https://i.imgur.com/cefaKI3.png)
 
