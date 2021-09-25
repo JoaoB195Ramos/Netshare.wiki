@@ -33,7 +33,7 @@ Netshare.
 - Entregar a conta ao cliente.
 
 ## Especificação de Cenário de Caso de Uso:
-- Caso de Uso - Realizar Pedido 
+## Caso de Uso - Realizar Pedido 
 - Feito por: Victor Costa 
 
 ![realiza pedido](https://i.imgur.com/cefaKI3.png)
