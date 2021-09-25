@@ -38,6 +38,16 @@ Netshare.
 
 ![realiza pedido](https://i.imgur.com/cefaKI3.png)
 
+## Caso de Uso - Entregar Pedido 
+- Feito por: Lucas Tonin 
+
+![Finaliza pedido](https://i.imgur.com/OlraK6G.png)
+
+## Caso de Uso - Solicitação de colaboração 
+- Feito por: João Pedro Bianchini 
+
+![Colaborador](https://i.imgur.com/x2xyFba.png)
+
 ## Membros:
 
 > João Pedro Bianchini Ramos 🙏
