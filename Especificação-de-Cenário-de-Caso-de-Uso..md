@@ -1,0 +1,1 @@
+## Especificação de Cenário de Caso de Uso.
