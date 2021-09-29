@@ -29,11 +29,18 @@ Netshare.
 - Entregar a conta ao cliente.
 
 ## Especificação de Cenário de Caso de Uso:
+- REGRAS:
+- RN1: Cliente só poderá realizar pedido após validar documentos
+- RN2: Colaborador precisa fornecer uma conta autenticada
+- RN3: A conta fornecida será posse da Netshare durante o período do aluguel
+- RN4: Cliente não terá contato com o colaborador
+
 ## Caso de Uso - Realizar Pedido 
 - Feito por: Victor Costa 
 - Descrição: Permitir o cliente realizar um pedido no sistema
 - Ator: Cliente
-- Pré-Condição: Cliente solicita o cadastro no sistema
+- Regras: RN1, RN4.
+- Pré-Condição: Cliente se cadastrar no sistema
 - Pós-Condição: Informação e pagamento do pedido registrado no sistema
 
 ![realiza pedido](https://i.imgur.com/cefaKI3.png)
@@ -42,6 +49,7 @@ Netshare.
 - Feito por: Lucas Tonin 
 - Descrição: Gerenciamento de pedidos e liberação de contas
 - Ator: Funcionário
+- Regras: RN3, RN4.
 - Pré-condição = solicitação de serviço.
 - Pós-condição = liberação de conta para o cliente e liberação de pagamento para o colaborador.
 
@@ -51,6 +59,7 @@ Netshare.
 - Feito por: João Pedro Bianchini 
 - Descrição: Ceder conta e dados para o sistema empresa afim de receber em troca um contrato financeiro entre cliente e colaborador.
 - Ator: Colaborador
+- Regras: RN2, RN3, RN4.
 - Pré-condição = ceder credenciais.
 - Pós-condição = Contrato financeiro como pré-requisito.
 
