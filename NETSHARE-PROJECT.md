@@ -43,7 +43,7 @@ Netshare.
 - Pré-Condição: Cliente se cadastrar no sistema
 - Pós-Condição: Informação e pagamento do pedido registrado no sistema
 
-![realiza pedido](https://i.imgur.com/cefaKI3.png)
+![REGRAS DE USO](https://i.imgur.com/aSnPMIm.png)
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
