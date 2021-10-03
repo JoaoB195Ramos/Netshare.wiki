@@ -66,6 +66,8 @@ Netshare.
 
 ![Colaborador](https://i.imgur.com/x2xyFba.png)
 
+# Classes de dominio
+![Dominio](https://i.imgur.com/aeqDGHU.png)
 ## Membros:
 
 > João Pedro Bianchini Ramos 🙏
