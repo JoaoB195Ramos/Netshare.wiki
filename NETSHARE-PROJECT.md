@@ -66,8 +66,46 @@ Netshare.
 
 ![Colaborador](https://i.imgur.com/x2xyFba.png)
 
-# Classes de dominio
+# Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
+
+# Dicionário
+- Cliente:
+
+Atributos: Usuario, senha e cpf.
+
+Funções: realizar pedidos.
+
+- Colaborador:
+
+Atributos: usuário, senha e cpf.
+
+Funções: fornecer contas.
+
+- Pedido de aluguel:
+
+Atributos: período e preço.
+
+Funções: possuir conta e solicitar pagamento.
+
+- Pagamento:
+
+Atributos: valor e estado.
+
+Funções: solicitado pelo pedido.
+
+- Conta:
+
+Atributo: login e senha
+
+Função: ficar no armazenamento.
+
+- Armazenamento:
+
+Atributos: quantidades de contas.
+
+Função: armazenar contas.
+
 ## Membros:
 
 > João Pedro Bianchini Ramos 🙏
