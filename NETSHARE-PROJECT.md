@@ -70,41 +70,41 @@ Netshare.
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
 
 # Dicionário
-- Cliente:
+### **Cliente:**
 
-Atributos: Usuario, senha e cpf.
+- Atributos: Usuario, senha e cpf.
 
-Funções: realizar pedidos.
+- Funções: realizar pedidos.
 
-- Colaborador:
+### **Colaborador:**
 
-Atributos: usuário, senha e cpf.
+- Atributos: usuário, senha e cpf.
 
-Funções: fornecer contas.
+- Funções: fornecer contas.
 
-- Pedido de aluguel:
+### **Pedido de aluguel:**
 
-Atributos: período e preço.
+- Atributos: período e preço.
 
-Funções: possuir conta e solicitar pagamento.
+- Funções: possuir conta e solicitar pagamento.
 
-- Pagamento:
+### **Pagamento:**
 
-Atributos: valor e estado.
+- Atributos: valor e estado.
 
-Funções: solicitado pelo pedido.
+- Funções: solicitado pelo pedido.
 
-- Conta:
+### **Conta:**
 
-Atributo: login e senha
+- Atributo: login e senha
 
-Função: ficar no armazenamento.
+- Função: ficar no armazenamento.
 
-- Armazenamento:
+### **Armazenamento:**
 
-Atributos: quantidades de contas.
+- Atributos: quantidades de contas.
 
-Função: armazenar contas.
+- Função: armazenar contas.
 
 ## Membros:
 
