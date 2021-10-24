@@ -45,7 +45,11 @@ Netshare.
 
 ![REGRAS DE USO](https://i.imgur.com/aSnPMIm.png)
 
+## Protótipo de Telas - Realizar Pedido
+- Feito por: Victor Costa
 ![proto1](https://i.imgur.com/gHHccQh.png)
+
+Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=0%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A2
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
