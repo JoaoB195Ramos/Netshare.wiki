@@ -66,7 +66,7 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 ![proto2](https://i.imgur.com/5hONwfz.png)
 
-Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=108%3A447&scaling=scale-down&page-id=108%3A382&starting-point-node-id=108%3A447
+Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=112%3A1363&scaling=scale-down&page-id=108%3A1604&starting-point-node-id=112%3A1363&show-proto-sidebar=1
 
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
