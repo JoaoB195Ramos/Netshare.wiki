@@ -79,6 +79,11 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 ![Colaborador](https://i.imgur.com/x2xyFba.png)
 
+## Protótipo de Telas - Solicitação de colaboração
+- Feito por: João Pedro B. Ramos
+![proto3](https://i.imgur.com/IcZVovs.png)
+Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=108%3A447&scaling=scale-down&page-id=108%3A382&starting-point-node-id=108%3A447
+
 # Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
 
