@@ -45,6 +45,8 @@ Netshare.
 
 ![REGRAS DE USO](https://i.imgur.com/aSnPMIm.png)
 
+![proto1](https://i.imgur.com/gHHccQh.png)
+
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
 - Descrição: Gerenciamento de pedidos e liberação de contas
