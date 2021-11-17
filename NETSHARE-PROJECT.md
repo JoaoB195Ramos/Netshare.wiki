@@ -53,6 +53,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Realizar Pedido
 - Feito por: Victor Costa
 
+![seq2](https://i.imgur.com/NNdRqIK.png)
+
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
