@@ -66,14 +66,14 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 ![Finaliza pedido](https://i.imgur.com/OlraK6G.png)
 
-## Protótipo de Telas - Finaliza pedido
+## Protótipo de Telas - Entregar pedido
 - Feito por: Lucas Tonin
 
 ![proto2](https://i.imgur.com/5hONwfz.png)
 
 Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=112%3A1363&scaling=scale-down&page-id=108%3A1604&starting-point-node-id=112%3A1363&show-proto-sidebar=1
 
-## Diagrama de Sequência - Finaliza Pedido
+## Diagrama de Sequência - Entregar Pedido
 - Feito por: Lucas Tonin
 
 ![seq1](https://i.imgur.com/AC16oSt.png)
