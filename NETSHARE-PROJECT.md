@@ -50,6 +50,9 @@ Netshare.
 ![proto1](https://i.imgur.com/gHHccQh.png)
 Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=0%3A2&scaling=scale-down&page-id=0%3A1&starting-point-node-id=0%3A2
 
+## Diagrama de Sequência - Realizar Pedido
+- Feito por: Victor Costa
+
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
@@ -68,6 +71,10 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=112%3A1363&scaling=scale-down&page-id=108%3A1604&starting-point-node-id=112%3A1363&show-proto-sidebar=1
 
+## Diagrama de Sequência - Realizar Pedido
+- Feito por: Lucas Tonin
+
+
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
 - Descrição: Ceder conta e dados para o sistema empresa afim de receber em troca um contrato financeiro entre cliente e colaborador.
@@ -83,6 +90,11 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 - Feito por: João Pedro B. Ramos
 ![proto3](https://i.imgur.com/IcZVovs.png)
 Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=108%3A447&scaling=scale-down&page-id=108%3A382&starting-point-node-id=108%3A447
+
+
+## Diagrama de Sequência - Realizar Pedido
+- Feito por: João Pedro B. Ramos
+
 
 # Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
