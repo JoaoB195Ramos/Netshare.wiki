@@ -73,7 +73,7 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=112%3A1363&scaling=scale-down&page-id=108%3A1604&starting-point-node-id=112%3A1363&show-proto-sidebar=1
 
-## Diagrama de Sequência - Realizar Pedido
+## Diagrama de Sequência - Finaliza Pedido
 - Feito por: Lucas Tonin
 
 ![seq1](https://i.imgur.com/AC16oSt.png)
@@ -96,7 +96,7 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/Prototyping-in-Figma?node-id=108%3A447&scaling=scale-down&page-id=108%3A382&starting-point-node-id=108%3A447
 
 
-## Diagrama de Sequência - Realizar Pedido
+## Diagrama de Sequência - Solicitação de colaboração
 - Feito por: João Pedro B. Ramos
 
 ![seq3](https://i.imgur.com/FNWjrW2.png)
