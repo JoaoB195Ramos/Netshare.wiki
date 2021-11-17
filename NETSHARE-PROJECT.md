@@ -76,6 +76,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Realizar Pedido
 - Feito por: Lucas Tonin
 
+![seq1](https://i.imgur.com/AC16oSt.png)
+
 
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
