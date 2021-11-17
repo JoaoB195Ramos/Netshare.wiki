@@ -99,6 +99,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Realizar Pedido
 - Feito por: João Pedro B. Ramos
 
+![seq3](https://i.imgur.com/FNWjrW2.png)
+
 
 # Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
