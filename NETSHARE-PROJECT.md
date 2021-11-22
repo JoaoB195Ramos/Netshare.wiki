@@ -97,6 +97,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Classes de Projeto - Entregar Pedido
 - Feito por: Lucas Tonin
 
+![pj2](https://i.imgur.com/v8Z0Uv5.png)
+
 
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
@@ -127,6 +129,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 ## Diagrama de Classes de Projeto - Solicitação de colaboração
 - Feito por: João Pedro B. Ramos
+
+![pj3](https://i.imgur.com/QGpp0Fx.png)
 
 # Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
