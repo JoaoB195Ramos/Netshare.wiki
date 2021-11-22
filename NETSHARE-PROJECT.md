@@ -58,6 +58,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Realizar Pedido
 - Feito por: Victor Costa
 
+![seq1final](https://i.imgur.com/1b2aNJu.png)
+
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
 - Descrição: Gerenciamento de pedidos e liberação de contas
