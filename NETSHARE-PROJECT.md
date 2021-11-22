@@ -85,6 +85,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Entregar Pedido
 - Feito por: Lucas Tonin
 
+![seq2final](https://i.imgur.com/IT6uj2C.png)
+
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
 - Descrição: Ceder conta e dados para o sistema empresa afim de receber em troca um contrato financeiro entre cliente e colaborador.
