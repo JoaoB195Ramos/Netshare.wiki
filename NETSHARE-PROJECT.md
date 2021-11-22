@@ -112,6 +112,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Solicitação de colaboração
 - Feito por: João Pedro B. Ramos
 
+![seq3final](https://i.imgur.com/nsQ8mY4.png)
+
 
 # Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
