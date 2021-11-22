@@ -53,11 +53,10 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência Inicial - Realizar Pedido
 - Feito por: Victor Costa
 
-## Diagrama de Sequência - Realizar Pedido
-- Feito por: Victor Costa
-
 ![seq2](https://i.imgur.com/NNdRqIK.png)
 
+## Diagrama de Sequência - Realizar Pedido
+- Feito por: Victor Costa
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
@@ -79,11 +78,10 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência Inicial - Entregar Pedido
 - Feito por: Lucas Tonin
 
-## Diagrama de Sequência - Entregar Pedido
-- Feito por: Lucas Tonin
-
 ![seq1](https://i.imgur.com/AC16oSt.png)
 
+## Diagrama de Sequência - Entregar Pedido
+- Feito por: Lucas Tonin
 
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
