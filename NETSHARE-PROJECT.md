@@ -63,6 +63,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Classes de Projeto - Realizar Pedido
 - Feito por: Victor Costa
 
+![pj1](https://i.imgur.com/lsPuYS5.png)
+
 
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
