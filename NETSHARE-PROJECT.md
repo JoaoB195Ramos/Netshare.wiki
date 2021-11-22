@@ -60,6 +60,10 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 ![seq1final](https://i.imgur.com/1b2aNJu.png)
 
+## Diagrama de Classes de Projeto - Realizar Pedido
+- Feito por: Victor Costa
+
+
 ## Caso de Uso - Entregar Pedido 
 - Feito por: Lucas Tonin 
 - Descrição: Gerenciamento de pedidos e liberação de contas
@@ -85,7 +89,12 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 ## Diagrama de Sequência - Entregar Pedido
 - Feito por: Lucas Tonin
 
+
 ![seq2final](https://i.imgur.com/IT6uj2C.png)
+
+## Diagrama de Classes de Projeto - Entregar Pedido
+- Feito por: Lucas Tonin
+
 
 ## Caso de Uso - Solicitação de colaboração 
 - Feito por: João Pedro Bianchini 
@@ -114,6 +123,8 @@ Link do Protótipo no Figma: https://www.figma.com/proto/pOwoNXU6iXYAtSUa95de0Y/
 
 ![seq3final](https://i.imgur.com/nsQ8mY4.png)
 
+## Diagrama de Classes de Projeto - Solicitação de colaboração
+- Feito por: João Pedro B. Ramos
 
 # Classes de domínio
 ![Dominio](https://i.imgur.com/aeqDGHU.png)
